@@ -1,0 +1,19 @@
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files and local configuration
+*.log
+*.tmp
+.env
+.env.*
+!.env.example
+__pycache__/
+node_modules/
